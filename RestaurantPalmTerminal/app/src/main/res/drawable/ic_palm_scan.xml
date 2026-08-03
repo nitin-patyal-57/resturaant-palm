@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- outer scan ring -->
+    <path
+        android:pathData="M100,20 A80,80 0 1,1 99.9,20"
+        android:strokeColor="#3322D3EE"
+        android:strokeWidth="2"
+        android:fillColor="#00000000" />
+
+    <!-- middle scan ring -->
+    <path
+        android:pathData="M100,45 A55,55 0 1,1 99.9,45"
+        android:strokeColor="#6622D3EE"
+        android:strokeWidth="2"
+        android:fillColor="#00000000" />
+
+    <!-- palm base -->
+    <path
+        android:pathData="M70,150 C68,120 65,100 66,90 C67,83 76,82 78,90 C79,96 80,104 80,104
+                           L80,70 C80,63 90,63 90,70 L90,104 L92,104 L92,60 C92,53 102,53 102,60
+                           L102,104 L104,104 L104,64 C104,57 114,57 114,64 L114,104 L116,104
+                           C116,104 122,92 128,92 C134,92 136,98 134,106 C130,122 126,135 122,150
+                           C119,158 112,162 100,162 C86,162 74,160 70,150 Z"
+        android:fillColor="#22D3EE"
+        android:fillAlpha="0.18"
+        android:strokeColor="#22D3EE"
+        android:strokeWidth="2.5" />
+
+    <!-- scan line -->
+    <path
+        android:pathData="M60,110 L140,110"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3"
+        android:fillColor="#00000000" />
+</vector>
